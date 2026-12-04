@@ -1,0 +1,20 @@
+<section class="research shell" id="research" aria-labelledby="research-title">
+  <header class="section-heading">
+    <p class="eyebrow">{{ site.data.home.research.eyebrow }}</p>
+    <h2 id="research-title">{{ site.data.home.research.title }}</h2>
+  </header>
+  <div class="research__grid">
+    {% for direction in site.data.home.research.directions %}
+      <article class="research-direction">
+        <p class="research-direction__number">{{ direction.number }}</p>
+        <h3>{{ direction.title }}</h3>
+        <p>{{ direction.thesis }}</p>
+        <p class="research-direction__projects">
+          {% for project in direction.projects %}
+            <a href="{{ project.url }}" target="_blank" rel="noreferrer">{{ project.name }}</a>{% unless forloop.last %}, {% endunless %}
+          {% endfor %}
+        </p>
+      </article>
+    {% endfor %}
+  </div>
+</section>

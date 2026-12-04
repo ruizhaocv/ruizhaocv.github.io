@@ -8,6 +8,5 @@ redirect_from:
   - /about.html
 ---
 
-<div class="shell">
-  <h1>Rui Zhao</h1>
-</div>
+{% include home/hero.html %}
+{% include home/research-agenda.html %}

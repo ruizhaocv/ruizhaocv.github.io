@@ -10,3 +10,48 @@ navigation:
   - label: Scholar
     url: "https://scholar.google.com.hk/citations?user=wYs7vogAAAAJ"
     external: true
+
+hero:
+  eyebrow: "NUS · GENERATIVE AI"
+  title: "Building omni world models"
+  description: "Generative models that understand, simulate, and interact with the visual world."
+  image_webp: "/images/hero-desert.webp"
+  image_fallback: "/images/hero-desert.jpg"
+  image_alt: "Rui Zhao standing in the Wadi Rum desert with sandstone mountains in the background."
+
+research:
+  eyebrow: "Research Agenda"
+  title: "Four capabilities toward omni world models."
+  directions:
+    - number: "01"
+      title: "Intervention"
+      thesis: "Steering virtual worlds in human-desired ways."
+      projects:
+        - name: "P-Flow"
+          url: "https://github.com/showlab/P-Flow"
+        - name: "MotionDirector"
+          url: "https://showlab.github.io/MotionDirector/"
+    - number: "02"
+      title: "Autonomy"
+      thesis: "Enabling generative models to evolve and improve themselves."
+      projects:
+        - name: "EvolveDirector"
+          url: "https://github.com/showlab/EvolveDirector"
+        - name: "DoraCycle"
+          url: "https://github.com/showlab/DoraCycle"
+    - number: "03"
+      title: "Omni-modality"
+      thesis: "Unifying vision and language in one generative framework."
+      projects:
+        - name: "DoraCycle"
+          url: "https://github.com/showlab/DoraCycle"
+        - name: "FlowInOne"
+          url: "https://csu-jpg.github.io/FlowInOne.github.io/"
+    - number: "04"
+      title: "Efficiency & Downstream"
+      thesis: "Faster generation and actionable world knowledge."
+      projects:
+        - name: "Glance"
+          url: "https://zhuobaidong.github.io/Glance/"
+        - name: "Dream.exe"
+          url: "https://github.com/showlab/Dream.exe"

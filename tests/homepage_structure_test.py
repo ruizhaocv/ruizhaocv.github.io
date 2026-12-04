@@ -61,6 +61,24 @@ class HomepageStructureTest(unittest.TestCase):
         self.assertNotIn("masthead", self.parser.classes)
         self.assertNotIn("sidebar", self.parser.classes)
 
+    def test_hero_states_the_research_identity(self) -> None:
+        self.assertIn("home", self.parser.ids)
+        self.assertIn("Building omni world models", self.parser.text)
+        self.assertIn(
+            "Generative models that understand, simulate, and interact with the visual world.",
+            self.parser.text,
+        )
+
+    def test_research_agenda_is_complete(self) -> None:
+        self.assertIn("research", self.parser.ids)
+        for title in (
+            "Intervention",
+            "Autonomy",
+            "Omni-modality",
+            "Efficiency & Downstream",
+        ):
+            self.assertIn(title, self.parser.text)
+
 
 if __name__ == "__main__":
     unittest.main()
