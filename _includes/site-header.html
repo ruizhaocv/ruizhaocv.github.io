@@ -1,0 +1,26 @@
+<header class="site-header">
+  <nav class="site-nav shell" aria-label="Primary navigation">
+    <a class="site-nav__brand" href="{{ '/' | relative_url }}">RZ</a>
+    <ul class="site-nav__links">
+      {% for item in site.data.home.navigation %}
+        <li>
+          <a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noreferrer"{% endif %}>
+            {{ item.label }}
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+    <details class="site-nav__menu">
+      <summary>Menu</summary>
+      <ul>
+        {% for item in site.data.home.navigation %}
+          <li>
+            <a href="{{ item.url }}"{% if item.external %} target="_blank" rel="noreferrer"{% endif %}>
+              {{ item.label }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </details>
+  </nav>
+</header>

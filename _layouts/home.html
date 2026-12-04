@@ -1,0 +1,17 @@
+---
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    {% include head.html %}
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {% include site-header.html %}
+    <main id="main-content">
+      {{ content }}
+    </main>
+    {% include site-footer.html %}
+    {% include analytics.html %}
+  </body>
+</html>

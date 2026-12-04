@@ -1,0 +1,12 @@
+navigation:
+  - label: About
+    url: "#about"
+  - label: Research
+    url: "#research"
+  - label: Publications
+    url: "#publications"
+  - label: News
+    url: "#news"
+  - label: Scholar
+    url: "https://scholar.google.com.hk/citations?user=wYs7vogAAAAJ"
+    external: true

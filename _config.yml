@@ -94,6 +94,10 @@ exclude:
   - vendor
   - google_scholar_crawler
   - github_myprofile_updater
+  - docs
+  - tests
+  - scripts
+  - images/image.png
 keep_files:
   - .git
   - .svn
@@ -127,7 +131,7 @@ defaults:
       path: ""
       type: pages
     values:
-      layout: default
+      layout: home
       author_profile: true
 
 
