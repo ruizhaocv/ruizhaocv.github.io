@@ -12,6 +12,22 @@ Check out full publication list at my <a href='https://scholar.google.com/citati
 [//]: # (Check out full publication list at my Google Scholar profile: <a href='https://scholar.google.com/citations?user=wYs7vogAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>.)
 
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Tech Report 2026</div><a href="https://hy-nomas.hy.tencent.com/"><img src='https://hy-nomas.hy.tencent.com/gallery/promo-draft-v2-20261023.jpg' alt="Hy-Nomas" width="100%"></a></div></div>
+<div class='paper-box-text' markdown="1">
+
+<b>Hy-Nomas: Towards Free-form Interactive World Generation</b><br>
+<i>Technical Report, 2026</i><br>
+<b>Core Contributor</b><br>
+[<a href="https://arxiv.org/abs/2610.36729">Technical Report</a>]
+[<a href="https://hy-nomas.hy.tencent.com/">Project Website</a>]
+[<a href="https://hy-nomas.hy.tencent.com/demo">Interactive Demo</a>]
+[[Github](https://github.com/Tencent-Hunyuan/Hy-Nomas)]<br>
+<div style="text-align: justify">
+
+</div>
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026</div><a href="images/P-Flow_method.png"><img src='images/P-Flow_method.png' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
